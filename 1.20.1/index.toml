@@ -1,0 +1,121 @@
+hash-format = "sha256"
+
+[[files]]
+file = "mods/ConfigManager-fabric-1.20.1-1.20.4-1.1.1.jar"
+hash = "be2f9cf16df2389803f75abc6a06e487fa68586aab72c31285480d58a044a81a"
+
+[[files]]
+file = "mods/Debugify-1.20.1%2B2.0.jar"
+hash = "c61b78a7609c989578e98837047bc026d32654a0ad55f9118bb35f295536949d"
+
+[[files]]
+file = "mods/NoChatReports-FABRIC-MC1.20.1-v2.2.6.jar"
+hash = "fa1cfb9116048184cec9d32d054848f429b73edc11f967693a947f57b401c18e"
+
+[[files]]
+file = "mods/cloth-config-11.1.165-fabric.jar"
+hash = "fc9db9c87aec1fd9b9e02f1f229a41c6324e39d1f2fef8b560b70ab76b1248c6"
+
+[[files]]
+file = "mods/cloth-config.pw.toml"
+hash = "f527329a215c35151a1ce5d640ff9a033e412f7f7f7e00dd0b9f9b2bd8714047"
+metafile = true
+
+[[files]]
+file = "mods/configmanager.pw.toml"
+hash = "7c696218d77b3308c4dd27f465eb9f726618360f57f95a3bdd6e13c5f4750007"
+metafile = true
+
+[[files]]
+file = "mods/debugify.pw.toml"
+hash = "8f611c3cf31eb5f5b3395b99414d794029192d556fd8dfc4b49a097a67134ccf"
+metafile = true
+
+[[files]]
+file = "mods/fabric-api-0.92.13%2B1.20.1.jar"
+hash = "a3800ddf4f17e659702a3dd3df7cf8422d7362be257bbe56770b530487f682ca"
+
+[[files]]
+file = "mods/fabric-language-kotlin-1.14.4%2Bkotlin.2.5.0.jar"
+hash = "d26682a52384a51f63d5e052e62d18629c4465edaa39a6d2d094046a3add277b"
+
+[[files]]
+file = "mods/ferrite-core.pw.toml"
+hash = "86cbfa8adbbb8be527f95aca49b427f892aa780773df141dfd7f4ffd02740bbd"
+metafile = true
+
+[[files]]
+file = "mods/ferritecore-6.0.1-fabric.jar"
+hash = "c7ba1118a05b2da900d1c369fbe1017a3e3ec3cafe5e51398b851279b9becf24"
+
+[[files]]
+file = "mods/krypton-0.2.3.jar"
+hash = "69ad1810206ce12181b1b083640f044e7e250781c36c96c655eac36209057698"
+
+[[files]]
+file = "mods/krypton.pw.toml"
+hash = "9063bac3fdf585a43d318e3f9773475a28ecb8fe80bc7689cc480851eef97420"
+metafile = true
+
+[[files]]
+file = "mods/lithium-fabric-mc1.20.1-0.11.4.jar"
+hash = "76133efe92aea907cf75562d9e26517deb170e2580e1ecd4979da2c8902de782"
+
+[[files]]
+file = "mods/lithium.pw.toml"
+hash = "c8695e51366b601c5e9118a5d5650d234cc25fc8d1f90ebd186c17c199ba7fca"
+metafile = true
+
+[[files]]
+file = "mods/midnightlib-fabric-1.9.3%2B1.20.1.jar"
+hash = "0076f2fbd47c1a13df7ed83a7a4058a488d1cab0dd2c44373cfdb3a5c6c35629"
+
+[[files]]
+file = "mods/mixintrace-1.1.1%2B1.17.jar"
+hash = "26ca21a27706cfa4561868f31c4fd07c542e8cc759419f5884ddff1f3a126a99"
+
+[[files]]
+file = "mods/mixintrace.pw.toml"
+hash = "6cd55df8041a48cb7f5f95ea4520f5ed59064e71ff9dab8b0e02bb922b68c9cb"
+metafile = true
+
+[[files]]
+file = "mods/modernfix-fabric-5.25.2%2Bmc1.20.1.jar"
+hash = "5c1f852046e62a17056bb6b571164e61644076c5eb9029c92b31e337cc62c0d9"
+
+[[files]]
+file = "mods/modernfix.pw.toml"
+hash = "0d438cc5a467aae6a9aa439a4547f990dfbaa4dc4e7bf5dbabf6d6e839411e83"
+metafile = true
+
+[[files]]
+file = "mods/no-chat-reports.pw.toml"
+hash = "c347399a43108f5bf4b827d83af7ecbdb987dd7a591ab0173e8992af0cfe06a1"
+metafile = true
+
+[[files]]
+file = "mods/placeholder-api-2.1.4%2B1.20.1.jar"
+hash = "c9d5786d379cf574fb0607dcb8d93cddf2cde2d6e49e714a6597acbe34646708"
+
+[[files]]
+file = "mods/simple-voice-chat.pw.toml"
+hash = "2ddc58258f031196d31293b62dd0012a7a260804deca5f505ad12f8f6fbfaf55"
+metafile = true
+
+[[files]]
+file = "mods/starlight-1.1.2%2Bfabric.dbc156f.jar"
+hash = "2b4bb0256279b9edeec050ea02751119e4a7c6933a2b0d2905a72c56b14882d8"
+
+[[files]]
+file = "mods/starlight.pw.toml"
+hash = "98553c2d49ef3a888954f24b7c49fe3442c01fd4fc1f1ed52c5898ed29d29d3b"
+metafile = true
+
+[[files]]
+file = "mods/yacl.pw.toml"
+hash = "8305bf17272f0c579b0930b751c12089de9fb157dbdb5c080836ce3daad310b5"
+metafile = true
+
+[[files]]
+file = "mods/yet_another_config_lib_v3-3.6.6%2B1.20.1-fabric.jar"
+hash = "7a2389ca436ea8f7abee787d6373f9526deece5d06785f3623b7fe89bd9b31ac"

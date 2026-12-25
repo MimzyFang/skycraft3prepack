@@ -1,0 +1,13 @@
+name = "1.14.4"
+author = "sky"
+version = "1.0.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "88a259074c7a40c15afa5e24122fb433cad73376be483db513b16448025b8d14"
+
+[versions]
+fabric = "0.20.1"
+minecraft = "1.14.4"

@@ -1,0 +1,10 @@
+hash-format = "sha256"
+
+[[files]]
+file = "mods/LegacyVoiceChat-Ornithe-mca0.2.8-0.2.0.jar"
+hash = "fdb3feef3c2d6a0d87a0f97d596941c4e1a4850b1f55d9371bab538135d2d48d"
+
+[[files]]
+file = "mods/osl.pw.toml"
+hash = "5272b8c77d265897fedf63ff6fa350cece66182db85cf52b3889e4bbacb69593"
+metafile = true

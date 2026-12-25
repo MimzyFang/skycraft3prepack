@@ -1,0 +1,13 @@
+name = "b1.7.3"
+author = "sky"
+version = "1.0.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "fa4bca45765980e1385f766c8a47f47b7a90b225db63949e798eb817b78f5f7d"
+
+[versions]
+fabric = "0.20.1"
+minecraft = "b1.7.3"
