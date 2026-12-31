@@ -1,12 +1,12 @@
 hash-format = "sha256"
 
 [[files]]
-file = "mods/LVC-Ages-0.2.0.jar"
-hash = "2561c0fd689ae3cb7b3e4a7a3f38a7041086992c6769a6b9dd9aa8b90b9fce51"
+file = "mods/AgesCore-0.6.9.jar"
+hash = "03886998af491356f04b9dc50ccb88d86f2aca20a358928e4de3f0d6f4bcb450"
 
 [[files]]
-file = "mods/LegacyVoiceChat-Ornithe-mc1.14.4-0.2.0.jar"
-hash = "471da701a33d0368079f94b6bc1916090b0c07541595e909724c10f2c475166e"
+file = "mods/LVC-Ages-0.2.0.jar"
+hash = "2561c0fd689ae3cb7b3e4a7a3f38a7041086992c6769a6b9dd9aa8b90b9fce51"
 
 [[files]]
 file = "mods/osl.pw.toml"

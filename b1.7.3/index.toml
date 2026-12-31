@@ -9,10 +9,6 @@ file = "mods/LVC-Ages-0.2.0.jar"
 hash = "2561c0fd689ae3cb7b3e4a7a3f38a7041086992c6769a6b9dd9aa8b90b9fce51"
 
 [[files]]
-file = "mods/LegacyVoiceChat-Ornithe-mcb1.7.3-0.2.0.jar"
-hash = "ed2c8c3316419c994f4533e7d3897975e86f2c1b01966f9b9cd2b1d302df85ba"
-
-[[files]]
 file = "mods/osl.pw.toml"
 hash = "5272b8c77d265897fedf63ff6fa350cece66182db85cf52b3889e4bbacb69593"
 metafile = true
