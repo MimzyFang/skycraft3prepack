@@ -1,6 +1,10 @@
 hash-format = "sha256"
 
 [[files]]
+file = "mods/LVC-Ages-0.2.0.jar"
+hash = "2561c0fd689ae3cb7b3e4a7a3f38a7041086992c6769a6b9dd9aa8b90b9fce51"
+
+[[files]]
 file = "mods/LegacyVoiceChat-Ornithe-mc1.7.10-0.2.0.jar"
 hash = "329c11be331d4c9b7bf78eb65672b94d9e86d61c513ee06417f6ca6703f8e944"
 

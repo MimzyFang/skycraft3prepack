@@ -1,8 +1,8 @@
 hash-format = "sha256"
 
 [[files]]
-file = "mods/fabric-api-0.42.0%2B1.16.jar"
-hash = "3df8dd503f35aa0ac9fab8ad9f9a369fdfd0b1ab544af19a3d626d948fb4586c"
+file = "mods/AgesCore-0.6.9.jar"
+hash = "03886998af491356f04b9dc50ccb88d86f2aca20a358928e4de3f0d6f4bcb450"
 
 [[files]]
 file = "mods/fabric-api.pw.toml"
@@ -15,21 +15,9 @@ hash = "3cbb2927c65785d13561baa88df7c1535c69275fc822933a3c1de081b0b89f9f"
 metafile = true
 
 [[files]]
-file = "mods/ferritecore-2.1.1-fabric.jar"
-hash = "c45df16fe61b73c5a0e2188e5d8047620ae9a66d6972c4033e0d6f820ffbef78"
-
-[[files]]
-file = "mods/krypton-0.1.2.jar"
-hash = "53f8bca97eaab739e38ed0da0bc7d3053f1143db28cf07d58c72cc95456b0798"
-
-[[files]]
 file = "mods/krypton.pw.toml"
 hash = "2148d404b7cf3a72a469be3433272f13218a98d0cc1af4b9abb2886bbc7848c3"
 metafile = true
-
-[[files]]
-file = "mods/lithium-fabric-mc1.16.5-0.6.6.jar"
-hash = "9067b45509fc3023d76bff85ad030ef01d30e5a9fbfe7815ff666ad31bba4d28"
 
 [[files]]
 file = "mods/lithium.pw.toml"
@@ -37,17 +25,9 @@ hash = "2d900464b3ed58efb3001fe22115cfd04b90a3c699d7c3f6f1895ff3565cb23b"
 metafile = true
 
 [[files]]
-file = "mods/mixintrace-1.0.0.jar"
-hash = "ccd0d5b9132f31e5e5a81eddbf869827dd3a059f137bef5366dc64d9908d53db"
-
-[[files]]
 file = "mods/mixintrace.pw.toml"
 hash = "17494bd50e36e2b83d83a75401bad2dad29cda2b50b60f0de1089f0c63068343"
 metafile = true
-
-[[files]]
-file = "mods/modernfix-fabric-5.18.0%2Bmc1.16.5.jar"
-hash = "4167100213ec9ec6e63735563cf0a947fa3cfc277fc3c19872bea6fff10467b5"
 
 [[files]]
 file = "mods/modernfix.pw.toml"
