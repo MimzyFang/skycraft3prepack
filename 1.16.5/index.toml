@@ -35,11 +35,6 @@ hash = "2200d31cda8371b17d81c624416fa754405cbc5b359d58c02b1aa77dac9cb356"
 metafile = true
 
 [[files]]
-file = "mods/ok-zoomer.pw.toml"
-hash = "23c899b98dd0fef7e9e69f1e86164ab1f578873c2ef0946c197bbde842e3401f"
-metafile = true
-
-[[files]]
 file = "mods/simple-voice-chat.pw.toml"
 hash = "4dfe3893e656a749927f2812f979ae526d23936cb1f2dff947dce3d5375443d1"
 metafile = true
