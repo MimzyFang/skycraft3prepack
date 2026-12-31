@@ -1,6 +1,10 @@
 hash-format = "sha256"
 
 [[files]]
+file = "1.7.10-1.12.2/RemoveOldLog4j.jar"
+hash = "4aa71bcca37df29d245411e20fc802765aaa2826f4d24a7d97b16f7e7527b53f"
+
+[[files]]
 file = "mods/AgesCore-0.6.9.jar"
 hash = "03886998af491356f04b9dc50ccb88d86f2aca20a358928e4de3f0d6f4bcb450"
 
