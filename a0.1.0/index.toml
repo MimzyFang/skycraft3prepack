@@ -1,10 +1,9 @@
 hash-format = "sha256"
 
 [[files]]
-file = "mods/LegacyVoiceChat-Ornithe-mca0.1.0-0.2.0.jar"
-hash = "903c113f95e1a26790508cd99e0cdb83395560e8889b2f3f52909a1ca5983610"
+file = "mods/AgesCore-mca0.1.0-0.6.4.jar"
+hash = "f694be0d775e80e23867857db4248c213813c4e15f45ff4de5acdf580af8c212"
 
 [[files]]
-file = "mods/osl.pw.toml"
-hash = "5272b8c77d265897fedf63ff6fa350cece66182db85cf52b3889e4bbacb69593"
-metafile = true
+file = "mods/LegacyVoiceChat-Ornithe-mca0.1.0-0.2.0.jar"
+hash = "903c113f95e1a26790508cd99e0cdb83395560e8889b2f3f52909a1ca5983610"
